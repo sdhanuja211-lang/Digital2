@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Dashboard</title>
+    <link rel="stylesheet" href="./dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">MarketPro</h2>
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>Campaigns</li>
+                <a href="error.html">
+                    <button class="back-btn">Go Back </button>
+                </a>
+            </ul>
+        </aside>
+
+        <!-- Main -->
+        <div class="main-content">
+
+            <header class="header">
+                <h1>Digital Marketing Dashboard</h1>
+            </header>
+
+            <!-- Stats -->
+            <section class="cards">
+                <div class="card">
+                    <h3>Total Visitors</h3>
+                    <p>24,580</p>
+                </div>
+                <div class="card">
+                    <h3>Leads</h3>
+                    <p>1,245</p>
+                </div>
+                <div class="card">
+                    <h3>Conversions</h3>
+                    <p>320</p>
+                </div>
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <p>$8,450</p>
+                </div>
+            </section>
+
+            <!-- Charts -->
+            <section class="charts">
+
+                <!-- Bar Chart -->
+                <div class="chart-box">
+                    <h2>Monthly Visitors</h2>
+                    <div class="bar-chart">
+                        <div style="height:60%"></div>
+                        <div style="height:75%"></div>
+                        <div style="height:90%"></div>
+                        <div style="height:70%"></div>
+                        <div style="height:85%"></div>
+                        <div style="height:95%"></div>
+                    </div>
+                </div>
+
+                <!-- Pie Chart -->
+                <div class="chart-box">
+                    <h2>Traffic Source</h2>
+                    <div class="pie-chart"></div>
+                </div>
+
+                <!-- Line Graph -->
+                <div class="chart-box full-width">
+                    <h2>Revenue Growth</h2>
+                    <div class="line-chart">
+                        <svg viewBox="0 0 300 150">
+                            <polyline fill="none" stroke="#2563eb" stroke-width="3"
+                                points="0,120 50,90 100,100 150,60 200,80 250,40 300,50" />
+                        </svg>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
